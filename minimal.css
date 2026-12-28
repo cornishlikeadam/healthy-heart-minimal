@@ -162,7 +162,6 @@ main > .quiet-pulse { display: grid; grid-template-columns: minmax(0, 1fr) minma
   .quiet-links { grid-template-columns: 1fr; }
   #tab { right: 12px; bottom: 10px; }
   #still { right: 12px; bottom: 67px; }
-  body:has(.quiet-hero) :is(#tab, #still) { scale: .82; transform-origin: bottom right; }
 }
 @media (prefers-reduced-motion: reduce) {
   .quiet-trace { animation: none; }
